@@ -8,6 +8,11 @@ redirect_from:
 
 ## Selected Publications
 
+**Training Language Models to Orchestrate Their Own Exploration**  
+**Ian Wu**, Yuxiao Qu, Amrith Setlur, Shilun Li, Xuandi Ren, Satyaki Chakraborty, Venkatesan Guruswami, Aviral Kumar  
+*Preprint*  
+[Paper](https://arxiv.org/pdf/2612.13552) | [Code](https://github.com/IanYHWu/LOrE) | [Website](https://cmu-aire.github.io/LOrE)
+
 **Reasoning Cache: Continual Improvement Over Long Horizons via Short-Horizon RL**  
 **Ian Wu**, Yuxiao Qu, Amrith Setlur, Aviral Kumar  
 *ICML 2026*  
