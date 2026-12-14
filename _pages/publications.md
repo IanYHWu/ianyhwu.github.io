@@ -17,7 +17,7 @@ redirect_from:
 **Ian Wu**, Yuxiao Qu, Amrith Setlur, Aviral Kumar  
 *ICML 2026*  
 *ICLR 2026 Workshop on Scaling Post-training for LLMs (Oral)*  
-[Paper](https://arxiv.org/pdf/2602.03773)
+[Paper](https://arxiv.org/pdf/2602.03773) | [Code](https://github.com/IanYHWu/rc)
 
 **InT: Self-Proposed Interventions Enable Credit Assignment in LLM Reasoning**  
 Matthew YR Yang, Hao Bai, **Ian Wu**, Gene Yang, Amrith Setlur, Aviral Kumar  
